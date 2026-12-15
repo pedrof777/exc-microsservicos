@@ -1,0 +1,11 @@
+server:
+  port: 8082
+
+spring:
+  application:
+    name: produto-service
+  mongodb:
+    uri: mongodb://admin:admin@localhost:27017/produtodb?authSource=admin
+  data:
+    mongodb:
+      auto-index-creation: true
